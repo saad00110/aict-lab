@@ -1,4 +1,4 @@
-\# AICT-Project
+# AICT-Project
 
 
 
@@ -6,41 +6,41 @@
 
 AICT-Project is a student portfolio website.
 
-\## Planned Website Features
+## Planned Website Features
 
-\- Home page with student introduction.
+- Home page with student introduction.
 
-\- About Me section.
+- About Me section.
 
-\- Educational background.
+- Educational background.
 
-\- Technical skills section.
+- Technical skills section.
 
-\- Projects showcase.
+- Projects showcase.
 
-\- Contact information.
-
-
-
-\## Technologies
-
-\- HTML
-
-\- CSS
-
-\- JavaScript
-
-\- Git and GitHub
+- Contact information.
 
 
 
-\## Project Objectives
+## Technologies
 
-\- Develop a professional student portfolio website.
+- HTML
 
-\- Improve HTML, CSS, and JavaScript skills.
+- CSS
 
-\- Showcase academic achievements and projects.
+- JavaScript
 
-\- Learn version control using Git and GitHub.
+- Git and GitHub
+
+
+
+## Project Objectives
+
+- Develop a professional student portfolio website.
+
+- Improve HTML, CSS, and JavaScript skills.
+
+- Showcase academic achievements and projects.
+
+- Learn version control using Git and GitHub.
 
