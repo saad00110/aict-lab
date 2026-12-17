@@ -2,7 +2,7 @@
 
 
 
-\## Project Description
+ ## Project Description
 
 AICT-Project is a student portfolio website.
 
