@@ -32,3 +32,15 @@ AICT-Project is a student portfolio website.
 
 \- Git and GitHub
 
+
+
+\## Project Objectives
+
+\- Develop a professional student portfolio website.
+
+\- Improve HTML, CSS, and JavaScript skills.
+
+\- Showcase academic achievements and projects.
+
+\- Learn version control using Git and GitHub.
+
